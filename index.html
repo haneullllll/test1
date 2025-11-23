@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>청년 복지 정보 포털</title>
 
-  <link rel="stylesheet" href="공통.css" />
+  <link rel="stylesheet" href="./css/commom.css" />
 
 
 
@@ -42,14 +42,14 @@
     <div class="nav-container">
       <div class="logo">
         <a href = "index.html">
-            <img src = "곰두리_16.png" alt = "로고" class = "logo-img">
+            <img src = "./assets/home.png" alt = "로고" class = "logo-img">
         </a>
         </div>
       <div class="menu">
-        <a href= "index.html">홈</a>
-        <a href="지역별 복지.html">지역별 복지</a>
-        <a href="청년창업.html">청년창업</a>
-        <a href="K-패스.html">K-패스</a>
+        <a href="index.html">홈</a>
+        <a href="welfare.html">지역별 복지</a>
+        <a href="startup.html">청년창업</a>
+        <a href="K-pass.html">K-패스</a>
       </div>
       <button class="hamburger-menu">
         <span class="line"></span>
@@ -68,12 +68,12 @@
 
   <div class="wrapper">
   <div class="side-img left">
-    <img src="곰두리home_좌우반전.png" alt="왼쪽 이미지" />
+    <img src="./css/home.png" alt="왼쪽 이미지" />
   </div>
 
   <!-- 카드 섹션 -->
   <div class="sections">
-    <div class="card" id="region" data-url="지역별 복지.html">
+    <div class="card" id="region" data-url="welfare.html">
       <h2>🧑‍🎓 지역별 청년 복지</h2>
       <p>서울, 경기, 춘천 거주 청년이 신청할 수 있는 지원 제도를 안내합니다.</p>
       <button class="reveal-btn" onclick="toggleInfo(this)">더보기</button>
@@ -83,7 +83,7 @@
 
     </div>
 
-      <div class="card" data-url="청년창업.html">
+      <div class="card" data-url="startup.html">
       <h2>청년창업지원도우미</h2>
       <p>청년 창업과 관련된 주요 내용들을 소개합니다!</p>
       <button class="reveal-btn" onclick="toggleInfo(this)">더보기</button>
@@ -93,7 +93,7 @@
     </div>
 
 
-    <div class="card" data-url="K-패스.html">
+    <div class="card" data-url="K-pass.html">
       <h2>🚆 K패스 청년</h2>
       <p>만 19세 ~ 39세 청년이면 대중교통 할인받아요!</p>
       <button class="reveal-btn" onclick="toggleInfo(this)">더보기</button>
@@ -105,7 +105,7 @@
 
   
   <div class="side-img right">
-    <img src="곰두리_16.png" alt="오른쪽 이미지" />
+    <img src="./assets/gomduri-16.png" alt="오른쪽 이미지" />
   </div>
 </div>
 
@@ -115,7 +115,7 @@
   </footer>
 
   <!-- 스크립트 -->
-   <script src = "공통.js"></script>
+   <script src = "./js/commom.js"></script>
   <script>
     
     function toggleInfo(button) { //버튼이 눌리면 실행되는 함수 현 "더보기"
