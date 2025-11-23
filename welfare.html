@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>청년 복지 정보</title>
-  <link rel="stylesheet" href="공통.css" />
+  <link rel="stylesheet" href="./css/commom.css" />
 
 
   
@@ -224,13 +224,13 @@ gap: 48px; }
   <nav>
     <div class="nav-container">
       <div class="logo">
-        <a href="index.html"><img src="곰두리_16.png" alt="로고" class="logo-img" /></a>
+        <a href="index.html"><img src="./assets/gomduri-16.png" alt="로고" class="logo-img" /></a>
       </div>
       <div class="menu">
         <a href="index.html">홈</a>
-        <a href="지역별 복지.html">지역별 복지</a>
-        <a href="청년창업.html">청년창업</a>
-        <a href="K-패스.html">K-패스</a>
+        <a href="welfare.html">지역별 복지</a>
+        <a href="startup.html">청년창업</a>
+        <a href="K-pass.html">K-패스</a>
       </div>
         <button class="hamburger-menu">
         <span class="line"></span>
@@ -360,7 +360,7 @@ gap: 48px; }
     </div>
 
     <div class="side-img right">
-      <img src="seoul.png" alt="오른쪽 지역 이미지" id="right-side-img"/>
+      <img src="./assets/gomduri-16.png" alt="오른쪽 지역 이미지" id="right-side-img"/>
     </div>
   </div>
 
@@ -368,14 +368,14 @@ gap: 48px; }
     Copyright © 2025. All rights reserved.
   </footer>
 
-<script src = "공통.js"></script>
+<script src = "./JS/commom.js"></script>
 <script>
     // ===== [공통] 스크립트에서 사용할 전역 변수들 =====
     const regionImages = {
-      "서울특별시": "곰두리2.png",
-      "경기도": "곰두리4.png",
-      "강원도": "곰두리5.png",
-      "전체": "곰두리_16.png" // '전체보기'를 위한 기본 이미지
+      "서울특별시": "./assets/gomduri-2.png",
+      "경기도": "./assets/gomduri-4.png",
+      "강원도": "./assets/gomduri-5.png",
+      "전체": "./assets/gomduro-16.png" // '전체보기'를 위한 기본 이미지
     };
 
     // ===== [신규] 사이드 패널과 이미지를 업데이트하는 전용 함수 =====
